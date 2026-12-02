@@ -44,24 +44,72 @@ A estrutura base do documento é separada de acordo com o número de aulas do cu
 
 \section{Fundamentação Teórica}
 
-Este tópico serve para descrever de forma teórica o conteúdo técnico a ser abordado nas aulas, mantendo uma linguagem acessível, mas eventualmente confuda por se tratar da compreensão do autor, algo que não reflete com exatidão a documentação oficial.
+Este tópico serve para descrever de forma teórica o conteúdo técnico a ser abordado nas aulas, mantendo uma linguagem acessível, mas eventualmente confusa por se tratar da compreensão do autor, algo que não reflete com exatidão a documentação oficial.
 
-\subsection{Formatação Textual e Pacote Geometry}
-Como tudo na vida, existem regras até mesmo para as margens de um documento científico. Nesse aspecto, o pacote geometry é um salvador no mundo do \LaTeX. Com ele é possível alterar as dimensões das margens nos mínimos detalhes, algo bastante útil para lidar com as regras, por vezes diferenciadas, da ABNT\footnote{Associação Brasileira de Normas Técnicas. Como é de se esperar, nada disso presta pra nada no mundo fora do Brasil, então aproveite com moderação.}.
+%\subsection{Formatação Textual e Pacote Geometry}
+%Como tudo na vida, existem regras até mesmo para as margens de um documento científico. Nesse aspecto, o pacote geometry é um salvador no mundo do \LaTeX. Com ele é possível alterar as dimensões das margens nos mínimos detalhes, algo bastante útil para lidar com as regras, por vezes diferenciadas, da ABNT\footnote{Associação Brasileira de Normas Técnicas. Como é de se esperar, nada disso presta pra nada no mundo fora do Brasil, então aproveite com moderação.}.
 
 
-No que diz respeito à formatação textual, existem diferenças expressivas entre fazer isso no Word\footnote{Treco da Microslop que nunca mais será utilizado pelo presente autor para edição de texto.}, por exemplo, ou em \LaTeX. No primeiro, a estilização textual ocorre de forma visual, tal qual todas as demais configurações no ambiente deles. Já no LaTeX, tal estilização acontece puramente dentro do próprio bloco de texto, seguindo a estrutura padrão de comandos. Pode parecer complexo em um primeiro momento, mas a beleza do processo compensa a curva de aprendizado.
+%No que diz respeito à formatação textual, existem diferenças expressivas entre fazer isso no Word\footnote{Treco da Microslop que nunca mais será utilizado pelo presente autor para edição de texto.}, por exemplo, ou em \LaTeX. No primeiro, a estilização textual ocorre de forma visual, tal qual todas as demais configurações no ambiente deles. Já no LaTeX, tal estilização acontece puramente dentro do próprio bloco de texto, seguindo a estrutura padrão de comandos. Pode parecer complexo em um primeiro momento, mas a beleza do processo compensa a curva de aprendizado.
 
-\subsection{O Paradigma LaTeX} % Cria subsessão
-Quando falamos sobre a criação da tecnologia, houve um conflito muito interessante entre duas vertentes de pensamento chamaadas de: \textbf{WYSIWYG e WYSIWYM}. A primeira trabalha a abordagem de \textit{What You See Is What You Get}, ou seja, o que você está vendo é exatamente como o documento vai ficar nos finalmentes, focando exclusivamente na abordagem visual. Vários softwares de edição de texto trabalham dessa forma, tais como \textbf{Microsoft Office; LibreOffice.} No segundo caso, o foco está no que o usuário \textbf{quer dizer}, por esse motivo o significado da sigla é \textit{What You See Is What You Mean}, focando em uma abordagem focada no \textit{feeling} do usuário. Pode parecer confuso, mas vai fazer sentido eventualmente.
+%\subsection{O Paradigma LaTeX} % Cria subsessão
+%Quando falamos sobre a criação da tecnologia, houve um conflito muito interessante entre duas vertentes de pensamento chamaadas de: \textbf{WYSIWYG e WYSIWYM}. A primeira trabalha a abordagem de \textit{What You See Is What You Get}, ou seja, o que você está vendo é exatamente como o documento vai ficar nos finalmentes, focando exclusivamente na abordagem visual. Vários softwares de edição de texto trabalham dessa forma, tais como \textbf{Microsoft Office; LibreOffice.} No segundo caso, o foco está no que o usuário \textbf{quer dizer}, por esse motivo o significado da sigla é \textit{What You See Is What You Mean}, focando em uma abordagem focada no \textit{feeling} do usuário. Pode parecer confuso, mas vai fazer sentido eventualmente.
 
 \subsection{A Plataforma Overleaf}
-A Overleaf é uma plataforma online para utilização do LaTeX sme ter que instalar nada na máquina local. Ela é bastante útil por já ter um ambiente pronto e configurado para utilização. O plano base é gratuito para todos, mas existem algumas tiers um pouco mais elevadas para assinatura, caso surja a necessidade.
+Em um primeiro momento, utilizaremos o Overleaf para compilação do nosso código LaTeX. A Overleaf é uma plataforma online para utilização do LaTeX sem ter que instalar nada na máquina local. Ela é bastante útil por já ter um ambiente pronto e configurado para utilização. O plano base é gratuito para todos, mas existem algumas tiers um pouco mais elevadas para assinatura, caso surja a necessidade.
 
 Como é de se esperar, a tier gratuita carrega algumas limitações, nada que atrapalhe o usuário médio, mas para trabalhos colaborativos, por exemplo, talvez seja mais interessante um plano pago. outra limitação evidente é a necessidade de conexão constante com a internet para o funcionamento. Por mais que isso signifique a possibilidade de acessar os documentos em qualquer lugar, também significa dependência de conexão e a impossibilidade de acesso quando ela não existe.
 
+\subsection{Sobre o Preâmbulo}
+Um dos pontos que pode chamar a atenção de quem ainda não teve contato prévio com LaTeX é a questão do preâmbulo. Em linhas gerais, ele nada mais é do que uma espécie de cabeçalho do arquivo, contendo ali todos os pacotes e suas respectivas configurações. Por exemplo, é neste espaço do documento em que o autor deve incluir as linhas específicas de código que permitam a inserção de imagens no corpo do texto, o modelo do arquivo (artigo, monografia, slide, etc.), instruções de margem do texto e por aí vai.
+
+Por mais que isso possa desanimar um eventual aspirante a usuário de LaTeX, é importante frisar que a elaboração do preâmbulo é algo pontual e que necessita de manutenção mínima e se mostra extremamente recompensador no longo prazo.
+
+\subsection{Utilização de Listas}
+Existem muitos motivos pelos quais alguém pode querere incluir listas no corpo do texto. O LaTeX fornece suporte para inserção de listas numeradas ou não e também a possibilidade de listas dentro de listas. Isso é bem parecido com a forma com a qual o HTML funciona, algo que pode ser um facilitador caso o usuário já tenha tido contato prévio com esta outra linguagem.
+
+Assim como a maior parte dos elementos em LaTeX, a utilização de listas parte do que é chamado de inicialização de ambiente, onde o usuário deve inserir um comando específico no corpo do texto para informar o compilador de que ele deseja inserir uma lista no local especificado. É preciso lembrar também de encerrar o ambiente de listas a fim de voltar à escrita regular do documento.
+
+\subsection{fórmulas Matemáticas}
+Existe uma dificuldade bastante grande quando falamos de inserir, por exemplo, fórmulas matemáticas dentro de um arquivo de texto. Na verdade, a dificuldade não está em incluir elas dentro do corpo do texto, mas sim de dispô-las de forma com que fiquem apresentáveis/legiveis e com a disposição correta. Felizmente, o LaTeX possui um suporte excepcional pra essa problemática.
+
+Da mesma forma como em outras inserções dentro do corpo do texto que não são texto corrido propriamente dito, é necessário criar o ambiente matemático, lembrando sempre de adicionar os pacotes a serem utilizados lá no preâmbulo. Dentro desse ambiente matemático o usuário consegue inserir qualquer notação matemática que for que, dentro das devidas configurações, se apresentará da forma devida, como se fosse escrita à mão, sem ter que brigar com a formatação do documento.
+
+
+\subsection{Utilização de Tabelas}
+As tabelas são um ponto interessante dentro do ambiente LaTeX. Quando pensamos em tabelas, vê à mente aquele estilo padrão, com linhas e colunas bem marcas, característicos de um Excel da vida. Mas é importante ter clareza quanto a qual tipo de formatação adotar para documentos acadêmicos.
+
+De maneira geral, as tabelas regulares citadas previamente são chamadas de grades. Uma tabela que é realmente reconhecida como tabela no ambiente LaTeX é chamada de grade. Esta última se caracteriza pela apresentação mais elegante e conta com leitura facilitada. Essa distição é necessária por conta de padronização, dependendo da revista/editora para o qual se submete um determinado documento, eles exigem que as tabelas sejam apresentadas de uma forma específica.
+
+\subsection{Inserção de Bibliografia}
+Esse tópico é um dos que mais surpreende positivamente. Não é tão incomum assim pensarmos que lidar com referências bibliográficas é um pesadelo, especialmente nos casos em que o documento tem um crescimento de tamanho exponencial. Realmente pode ser um problema, mas o LaTeX fornece ferramentas que facilitam muito esse trabalho pra quem redige o documento.
+
+As ferramentas disponibilizadas resultam em uma lista de referências utilizadas dispostas no fim do documento, ordenadas de acordo com a regra/padrão adotado. O interessante é que essas referências ficam armazenadas em um arquivo fora do arquivo principal, isso facilita a manutenção e correção de erros. Fora que também os lugares que comumente são utilizados como repositório de outros trabalhos acadêmicos (que são provavelmente citados em trabalhos posteriores) já fornecem uma versão de citação bibliográfica específica para LaTeX, algo que facilita bastante o fluxo de trabalho.
+
+\subsection{Templates Prontos}
+A utilização de templates prontos é uma das funcionalidades mais poderosas do LaTeX. É bem comum que revistas/editoras solicitem que os documentos submetidos à elas esteja dentro de uma formatação/seja redigido de determinada forma. Da mesma forma que temos o padrão ABNT em vigor aqui no Brasil, em outros lugares é necessário adaptar o documento para outro formato específico.
+
+Outro ponto importante de ser evidenciado é que as entidades que exigem essa formatação específica não sempre malignas e por vezes disponibilizam elas mesmas arquivos com as informações/configuraçãoes já preparadas por padrão, sendo necessário apenas inserir o texto desejado (talvez algumas outras alterações pontuações sejam necessárias, mas tudo já fica muito melhor encaminhado com esse empurrãozinho deles). 
+
+\subsection{Instalação Local}
+A migração do ambiente virtual com o Overleaf para o ambiente local é algo que vai ter que acontecer mais cedo ou mais tarde. O ambiente virtual oferece bastantes vantagens, mas está limitado às ferramentas que a plataforma disponibiliza e também à conexão constante que o usuário possui com a internet.
+
+Por outro lado, por mais que a utilização de um compilador LaTeX localmente resulte em mais controle do documento por parte do usuário, sem as limitações impostas pelo ambiente online (que muitas vezes exige um investimento financeiro para desbloqueio total de seu potencial), é importante lembrar que é preciso dispor do hardware necessário para a utilização local. Em linhas gerais, o armazenamento será um dos maiores limitadores, visto que o esforço computacional exigido para a compilação não é tão expressivo assim.
+
+\subsection{Versionamento de Código}
+O versionamento de código é um dos pontos que devem ser abordados com bastante atenção. O controle de versão é fundamental para a programação moderna, sendo utilizado em todas as áreas de desenvolvimento de software. São inúmeras as vantagens da utilização de técnicas de versionamento de código, mas, entre elas, uma se destaca com louvor :a possibilidade de reverter à uma versão antiga
+
+É inegável que efetuar qualquer atualização em uma base de código que já está em funcionamento pleno é arriscado. Por mais bem intencionada que seja a atualização, nenhuma alteração de código está isenta de causar problemas imprevistos ou comportamentos indesejados. A possibilidade de reverter à uma versão antiga do código resolve esse ponto, ao retornar para onde tudo estava funcionando, o trabalho de investigar a possível causa dos problemas fica mais acessível.
+
+\subsection{Modularização}
+O objetivo central da modularização é a organização do arquivo/pasta que contém nosso código LaTeX. Aqui se pode aplicar um princípio semelhante ao da utilização de funções em linguagens de programação, ou seja: limpeza do ambiente de trabalho, separação das seções do arquivo em blocos menores individuais e recompilar apenas a parte que teve alguma alteração de fato ao invés de evitar a recompilação geral do código completo.
+
+Essa prática de modularização é importante também pra aumentar a eficiência do fluxo de trabalho. Ela elimina a necessidade de ter que lidar com um arquivo enorme toda vez que quiser encontrar ou editar uma seção específica do trabalho, por exemplo. Outro ponto a ser considerado é a organização interna do diretório. Ao utilizar modularização, as imagens, por exemplo, ficam armazenadas em uma pasta específica, evitando uma possível poluição do diretório principal.
+
 \section{Metodologia Prática}
-De forma semelhante a do tópico anterior, esse aqui é um registro de o que foi aprendido em cada aula e como utilizar de forma responsável as habilidades adquiridas.
+De forma semelhante a do tópico anterior, esse aqui é um registro de o que foi aprendido em cada aula e como utilizar de forma responsável as habilidades adquiridas. Nesses tópicos específicos eu foco mais em utilização e em como o que foi discutido nas aulas se apresenta no corpo do texto.
+
+Em alguns momentos eu posso comentar mais ou menos sobre a teoria, mas, no geral, fica somente focado em utilização mesmo. O meu foco aqui não é colocar o código utilizado no corpo do texo, talvez devesse, mas minha visão é que da forma como fiz, a intenção é mostrar o que pode ser feito, qual o resultado, para aí sim o leitor curioso ir atrás de recursos que forneçam as instruções necessárias para a obtenção do resultado conhecido.
 
 \subsection{Aula 1}
 Em um passado\footnote{Relativo a uma época anterior a atual.} não muito distante, o ser humano inventou de escrever os documentos em papel no digital. Isso parece louco de bom, mas trouxe uma dificuldade imprevista: \textbf{não existia uma padronização para os documentos, cada um fazia o que parecia certo aos seus próprios olhos.}
@@ -73,10 +121,10 @@ Dessa dificuldade surgiu o LaTeX, \textit{uma tentativa de padronizar os documen
 Em linhas gerais, \textbf{o LaTeX nada mais é do que uma linguagem de programação}, algo que pode assustar em um primeiro momento, mas que acaba por não ser tão aterrorizante uma vez que se supera a curva de aprendizado. 
 
 
-Uma curiosidade é que o LaTeX na verdade\footnote{Relativo a não ser mentira.} é a junção de duas tecnologias: o motor em si que permite a escrita padronizada dos documentos, chamada esta de Tex; e a camada de alto nível para utilização facilitada deste motor, seria o La na frente da palavra, remetendo ao seu criador, Leslie Lamport (Deus abençoe o ego desse indivíduo).
+Uma curiosidade é que o LaTeX na verdade\footnote{Relativo a não ser mentira.} é a junção de duas tecnologias: o motor em si que permite a escrita padronizada dos documentos, chamada esta de Tex; e a camada de alto nível para utilização facilitada deste motor, seria o La na frente da palavra, remetendo ao seu criador, Leslie Lamport.
 
 
-Existem duas possibilidades atuais da utilização do LaTeX para a escrita de documentos: \textit{localmente ou em nuvem}. Na abordagem local, o usuário deve instalar o suporte à linguagem no ambiente de desenvolvimento a ser utilizado, uma alternativa bastante recorrente é o VSCodium. No que se refere à utilização em nuvem, dispomos de uma plataforma chamada \textbf{Overleaf}, nela não há necessidade de instalação nenhuma, sendo o documento compilado inteiramente no ambiente virtual da nuvem. Esta segunda abordagem carrega suas limitações, necessitando muitas vezes de recursos financeiros para utilização de funcionalidades mais avançadas (até mesmo convenientes).
+Existem duas possibilidades atuais da utilização do LaTeX para a escrita de documentos: \textit{localmente ou em nuvem}. Na abordagem local, o usuário deve instalar o suporte à linguagem no ambiente de desenvolvimento a ser utilizado, uma alternativa bastante recorrente é o VSCodium (ou VSCode). No que se refere à utilização em nuvem, dispomos de uma plataforma chamada \textbf{Overleaf}, nela não há necessidade de instalação nenhuma, sendo o documento compilado inteiramente no ambiente virtual da nuvem. Esta segunda abordagem carrega suas limitações, necessitando muitas vezes de recursos financeiros para utilização de funcionalidades mais avançadas (até mesmo convenientes).
 
 % \vspace{5cm} % Empurra o texto de baixo em 5cm
 
@@ -84,13 +132,15 @@ Existem duas possibilidades atuais da utilização do LaTeX para a escrita de do
 Na aula de hoje, reforçamos a importância de se ter um preâmbulo bem estruturado. De maneira semelhante, nos foram apresentados os conceitos de referenciar autores, resumo, sumário e sub-sessões, tudo sendo utilizado para deixar nossos documentos cada vez mais profissionais e atrativos às veredas.
 
 
-No que se refere a nomeação de autores, não é preciso discorrer sobre a importância desse campo no documento. A parte interessante é que o \LaTeX é inteligente o suficiente para saber a maneira correta da disposição dos nosmes dos autores, classificando de maneira automática o principal dos coadjuvantes, acrescentando também uma nota de rodapé para cada um deles, de acordo com as instruções.
+No que se refere a nomeação de autores, não é preciso discorrer sobre a importância desse campo no documento. A parte interessante é que o \LaTeX é inteligente o suficiente para saber a maneira correta da disposição dos nomes dos autores, classificando de maneira automática o principal dos coadjuvantes, acrescentando também uma nota de rodapé para cada um deles, de acordo com as instruções.
 
-Sobre o resumo, nada mais é, bem, do que um resumo do documento. Por padrão ele é redigido em uma fonte mais reduzida e vem antes de qualquer outro elemento no documento. Em teoria, ele deve conter um panorama geral de tudo o que será discorrido no corpo do texto, sem se alongar demais ou ser sucinto em demasia. A parte das palavras-chave geralmente está atrelada ao resumo, mas ainda não aprendemos a fazer, então vai ter que ficar pra próxima, sinto muito. Es tut mir leid.
+Sobre o resumo, nada mais é, bem, do que um resumo do documento. Por padrão ele é redigido em uma fonte mais reduzida e vem antes de qualquer outro elemento no documento. Em teoria, ele deve conter um panorama geral de tudo o que será discorrido no corpo do texto, sem se alongar demais ou ser sucinto em demasia.
 
 O sumário foi uma das surpresas mais agradáveis de se aprender LaTeX. Com uma linha de código você resolve todo esse problema.
 
 \subsection{Aula 3}
+Esta aula 3 serviu pra ver como funcionam as referências e também listas no embiente Latex, veja abaixo uma demonstração (talvez a fonte não seja do referido autor, se trata apenas de uma prova de conceito).
+
 Segundo Scheidt (2022), a tecnologia avança:
 \begin{quote} % Abre o ambiente de citação
     \singlespacing % Ativa espaçamento simples
@@ -98,23 +148,22 @@ Segundo Scheidt (2022), a tecnologia avança:
     "A transformação digital não é apenas uma mudança de ferramentas, mas uma remodelação completa na forma como as sociedades interagem, produzem e consomem."    
 \end{quote} % Fecha o ambiente de citação
 
-Lembra vagamente o HTML, o que significa que, caso o usuário já conheça esta outra, seu progresso já está 50\% concluído no aprendizado de LaTeX.
 
-Minhas obras favoritas de literatura são:
+Algumas de minhas obras favoritas de literatura em forma de lista:
 \begin{itemize} % Cria lista não numerada
-    \item O Exorcista
-    \item Drácula
+    \item O Exorcista, de William Peter Blatty
+    \item Drácula, de Bram Stoker
 \end{itemize}
 
 
 Mais obras boas:
 \begin{enumerate} % Cria lista numerada
-    \item As Ruínas
-    \item Moby Dick
+    \item As Ruínas, de Scott Smith
+    \item Moby Dick, de Herman Meville
 \end{enumerate}
 
 
-Lista de Estados onde já estive:
+Lista de Estados brasileiros onde já estive:
 \begin{itemize} % Um dentro do outro
     \item Região Sul:
     \begin{enumerate}
@@ -183,7 +232,7 @@ Chegou a hora de migrar do ambiente online do Overleaf para o local. Existem amb
 
 Quanto às desvantagens podemos citar o fato de que a instalação local pode ser computacionalmente exigente em determinados casos, já que o pacote completo do LaTeX pesa por volta dos 15GB de armazenamento em disco. Outro ponto a ser destacado é a possível curva de aprendizado a ser manobrada pelo usuário na preparação do ambiente local. Como o Overleaf fazia muita coisa por conta própria por baixo dos panos, sem que o usuário tivesse a necessidade de pedir, aqui a coisa muda de figura. Por um lado é excelente que o usuário esteja totalmente no controle do ambiente, mas isso quer dizer que ele vai ter que saber exatamente o que está sendo executado e acontecendo dentro de seu próprio ambiente. Um ponto extra é a necessidade de se preocupar com seus arquivos, uma vez que não estão naturalmente armazenados com cópia na nuvem, mas somente de forma local, há uma camada extra de atenção para que eles não se percam para sempre por conta de eventuais falhas de hardware ou até mesmo deslizes do usuário.
 
-De forma geral, o ambiente mais conveniente para se utilizar o LaTeX localmente é o VSCodium e suas variantes (blergh, VSCode aqui não). Além da instalação da extensão LaTeX Workshop, é preciso instalar o pŕoprio motor do LaTeX de forma separada, podendo o usuário optar pela instalação completa ()
+De forma geral, o ambiente mais conveniente para se utilizar o LaTeX localmente é o VSCodium ou uma de suas variantes. Além da instalação da extensão LaTeX Workshop, é preciso instalar o pŕoprio motor do LaTeX de forma separada, podendo o usuário optar pela instalação completa. Neste caso, o Tex Live serve para o pacote completo ao passo que o MikTex instala apenas as funcionalidades básicas e vai adicionando complementos conforme a necessidade do usuário, tal qual instalar uma extensão no navegador.
 
 \subsection{Aula 9}
 \lipsum[1-2]
@@ -191,11 +240,6 @@ De forma geral, o ambiente mais conveniente para se utilizar o LaTeX localmente 
 \subsection{Aula 10}
 \lipsum[1]
 
-\subsection{Aula 11}
-\lipsum[1-2]
-
-\subsection{Aula 12}
-\lipsum[1]
 
 \section{Considerações Finais}
 \lipsum[1]
