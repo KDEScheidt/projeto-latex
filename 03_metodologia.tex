@@ -1,0 +1,157 @@
+\section{Metodologia Prática}
+De forma semelhante a do tópico anterior, esse aqui é um registro de o que foi aprendido em cada aula e como utilizar de forma responsável as habilidades adquiridas. Nesses tópicos específicos eu foco mais em utilização e em como o que foi discutido nas aulas se apresenta no corpo do texto.
+
+Em alguns momentos eu posso comentar mais ou menos sobre a teoria, mas, no geral, fica somente focado em utilização mesmo. O meu foco aqui não é colocar o código utilizado no corpo do texo, talvez devesse, mas minha visão é que da forma como fiz, a intenção é mostrar o que pode ser feito, qual o resultado, para aí sim o leitor curioso ir atrás de recursos que forneçam as instruções necessárias para a obtenção do resultado conhecido.
+
+\subsection{Aula 1}
+Em um passado\footnote{Relativo a uma época anterior a atual.} não muito distante, o ser humano inventou de escrever os documentos em papel no digital. Isso parece louco de bom, mas trouxe uma dificuldade imprevista: \textbf{não existia uma padronização para os documentos, cada um fazia o que parecia certo aos seus próprios olhos.}
+
+
+Dessa dificuldade surgiu o LaTeX, \textit{uma tentativa de padronizar os documentos textuais digitalizados.} Tentativa esta que deu muito certo e sua contribuição é considerada o padrão ouro a ser utilizado na produção científica até hoje.
+
+
+Em linhas gerais, \textbf{o LaTeX nada mais é do que uma linguagem de programação}, algo que pode assustar em um primeiro momento, mas que acaba por não ser tão aterrorizante uma vez que se supera a curva de aprendizado. 
+
+
+Uma curiosidade é que o LaTeX na verdade\footnote{Relativo a não ser mentira.} é a junção de duas tecnologias: o motor em si que permite a escrita padronizada dos documentos, chamada esta de Tex; e a camada de alto nível para utilização facilitada deste motor, seria o La na frente da palavra, remetendo ao seu criador, Leslie Lamport.
+
+
+Existem duas possibilidades atuais da utilização do LaTeX para a escrita de documentos: \textit{localmente ou em nuvem}. Na abordagem local, o usuário deve instalar o suporte à linguagem no ambiente de desenvolvimento a ser utilizado, uma alternativa bastante recorrente é o VSCodium (ou VSCode). No que se refere à utilização em nuvem, dispomos de uma plataforma chamada \textbf{Overleaf}, nela não há necessidade de instalação nenhuma, sendo o documento compilado inteiramente no ambiente virtual da nuvem. Esta segunda abordagem carrega suas limitações, necessitando muitas vezes de recursos financeiros para utilização de funcionalidades mais avançadas (até mesmo convenientes).
+
+% \vspace{5cm} % Empurra o texto de baixo em 5cm
+
+\subsection{Aula 2}
+Na aula de hoje, reforçamos a importância de se ter um preâmbulo bem estruturado. De maneira semelhante, nos foram apresentados os conceitos de referenciar autores, resumo, sumário e sub-sessões, tudo sendo utilizado para deixar nossos documentos cada vez mais profissionais e atrativos às veredas.
+
+
+No que se refere a nomeação de autores, não é preciso discorrer sobre a importância desse campo no documento. A parte interessante é que o \LaTeX é inteligente o suficiente para saber a maneira correta da disposição dos nomes dos autores, classificando de maneira automática o principal dos coadjuvantes, acrescentando também uma nota de rodapé para cada um deles, de acordo com as instruções.
+
+Sobre o resumo, nada mais é, bem, do que um resumo do documento. Por padrão ele é redigido em uma fonte mais reduzida e vem antes de qualquer outro elemento no documento. Em teoria, ele deve conter um panorama geral de tudo o que será discorrido no corpo do texto, sem se alongar demais ou ser sucinto em demasia.
+
+O sumário foi uma das surpresas mais agradáveis de se aprender LaTeX. Com uma linha de código você resolve todo esse problema.
+
+\subsection{Aula 3}
+Esta aula serviu pra ver como funcionam as referências e também listas no embiente Latex, veja abaixo uma demonstração (talvez a fonte não seja do referido autor, se trata apenas de uma prova de conceito).
+
+Segundo Scheidt (2022), a tecnologia avança:
+\begin{quote} % Abre o ambiente de citação
+    \singlespacing % Ativa espaçamento simples
+    \small % Tamanho da fonte reduzido
+    "A transformação digital não é apenas uma mudança de ferramentas, mas uma remodelação completa na forma como as sociedades interagem, produzem e consomem."    
+\end{quote} % Fecha o ambiente de citação
+
+
+Algumas de minhas obras favoritas de literatura em forma de lista:
+\begin{itemize} % Cria lista não numerada
+    \item O Exorcista, de William Peter Blatty
+    \item Drácula, de Bram Stoker
+\end{itemize}
+
+
+Mais obras boas:
+\begin{enumerate} % Cria lista numerada
+    \item As Ruínas, de Scott Smith
+    \item Moby Dick, de Herman Meville
+\end{enumerate}
+
+
+Lista de Estados brasileiros onde já estive:
+\begin{itemize} % Um dentro do outro
+    \item Região Sul:
+    \begin{enumerate}
+        \item Santa Catarina
+        \item Paraná
+        \item Rio Grande do Sul
+    \end{enumerate}
+    \item Região Sudeste:
+    \begin{enumerate}
+        \item São Paulo
+    \end{enumerate}
+\end{itemize}
+
+
+\subsection{Aula 4}
+Essa aula é uma das que realmente convence o cidadão de que vale a pena sim aprender LaTeX. Vamos ver se eu consigo replicar neste tópico algumas equações.
+
+\begin{equation}
+    E = mc^2
+\end{equation}
+
+E deu super certo, veja só a imponência dessa equação posicionada perfeitamente dentro do corpo do texto e sem nenhum tipo de erro de formatação, tudo isso escrevendo apenas 3 linhas de comando.
+
+\begin{align*}
+    \min \quad & \sum_{(i,j) \in A} c_{ij} x_{ij} \\
+    \text{s.a.} \quad & \sum_{j:(i,j) \in A} x_{ij} - \sum_{j:(j,i) \in A} x_{ji} = b_i \\
+    & \qquad \qquad \qquad \qquad \qquad \forall i \in N \\
+    & l_{ij} \leq x_{ij} \leq u_{ij} \qquad \forall (i,j) \in A
+\end{align*}
+
+Essa aqui agora foi uma tentativa de representar a notação do problema de fluxo de custo mínimo, eu diria que obtivemos relativo sucesso.
+
+Creio que com estas demonstrações foi possível ver na prática como o LaTeX lida com expressões/notações matemáticas e como o suporte que ele provê pra sua utilização facilita bastante a inclusão destes artifícios de modo que a formatação fique perfeita sem comprometer nem a estrutura geral do documento ou a sanidade mental do autor.
+
+
+\subsection{Aula 5}
+Vejamos agora como inserir uma imagem em \LaTeX. Quando falamos em inserção de tabelas e imagens neste ambiente, cada uma dessas abordagens segue o mesmo padrão visto até agora: é necessário utilizar métodos específicos bem como a importação de pacotes no preâmbulo.
+
+O lado bom de utilizar o LaTeX pra fazer isso é que muita coisa é feita de forma automática. O usuário é responsável por inicializar o ambiente, seja ele de imagem ou tabela, e inserir as definições que desejar. Uma vez que o ambiente aberto da tabela/imagem é isolado do contexto maior do documento, os parâmetros inseridos ali não serão aplicados fora dele, isso é algo que carrega uma certa segurança para o usuário.~\cite{tanenbaum2014}
+
+Um ponto de atenção sobre tabelas: o mundo acadêmico prefere tabelas apenas com linhas verticais, vide tabela 1. Aquelas outras formas de fazer tabelas, padrão Word, por exemplo, é visto como amadorismo e nem consideradas tabelas são, aqui são vistas como grades.
+
+%cria o ambiente para inserção de imagem
+\begin{figure}[htb!]
+    \centering
+    \includegraphics[width=1\linewidth]{ridlavss.png}
+    \caption{Fato mais desconhecido de todos os brasileiros.}
+    \label{fig:ridlav}
+\end{figure}
+
+
+\begin{figure}[htb!]
+    \centering
+    \includegraphics[width=1\linewidth]{bandeclay.jpg}
+    \caption{Mais informações supostamente desconhecidas.}
+    \label{fig:bande}
+\end{figure}
+
+\begin{table}[htbp]
+    \centering
+    \caption{Componentes e seus valores}
+    \begin{tabular}{lcr}
+    \toprule
+    Componente & Quantidade & Valor (R\$) \\
+    \midrule
+    Sensor Laser & 2 & 1500,00 \\
+    Microcontrolador & 5 & 45,00 \\
+    \bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Aula 6}
+A ideia foi aprender a fazer referências cruzadas e também referências bibliográficas. As referências cruzadas seriam aquelas citações que o autor faz de coisas que já estão dentro do corpo do texto, como uma imagem, tabela e por aí vai. Isso se faz com o uso dos labels específico de cada elemento no momento de sua inserção no texto. Caso ele tenha sido feito corretamente, a referência cruzada só chama essa informação do label para citação no texto.
+
+Já as referências bibliográficas são aquelas que comumente aparecem no fim do documento, citando todas as fontes consultadas para elaboração da pesquisa. Pra essa o LaTeX faz uso de um arquivo externo, de extensão .bib. Uma vez configurado esse arquivo, é só incluir o comando de citação no corpo do texto que ele já puxa a referência indicada do arquivo .bib. É uma maravilha e funciona de uma forma que colabora muito mais pra manter a sanidade mental do autor do que ao utilizar o Word.
+
+\subsection{Aula 7}
+A aula de hoje foi sobre adaptação de templates acadêmicos. Até o momento utilizamos o template article, ele funciona bem pra rascunhos em geral, mas não compre com o que é necessário para trabalhos de publicação, por exemplo. É pra esse tipo de situação que abnTeX2 foi inventado. É um conjunto de ferramentas desenvolvidas por pesquisadores brasileiros que adapta o ambiente \LaTeX para redigir trabalhos no padrão ABNT. Dentro desse conjunto de ferramentas, temos suporte para comandos de folha de rosto, dedicatória, agradecimentos e até mesmo epígrafe, tudo formatado da maneira como deve ser. 
+
+Um ponto interessante sobre revistas que aceitam publicações é a de que elas mesmas disponibilizam arquivos já configurados com o template exigido para qualquer um que queira submeter uma publicação. Esses arquivos de template devem ser colocados na mesma pasta onde os arquivos do trabalho em andamento se encontra e importados da devida forma no preâmbulo. Um ponto de atenção é o de resistir à tentação de simplesmente copiar e colar seco o arquivo redigido dentro de um que já utilize esse template. A chance de isso dar problema é bastante alta.
+
+\subsection{Aula 8}
+Chegou a hora de migrar do ambiente online do Overleaf para o local. Existem ambas vantagens e desvantagens ao fazer esta migração. Entre as vantagens estão a independência da conexão constante com a internet, o controle e acesso completo ao ambiente de desenvolvimento e a segurança de ter os dados em um local supostamente sem compartilhamento em rede.
+
+Quanto às desvantagens podemos citar o fato de que a instalação local pode ser computacionalmente exigente em determinados casos, já que o pacote completo do LaTeX pesa por volta dos 15GB de armazenamento em disco. Outro ponto a ser destacado é a possível curva de aprendizado a ser manobrada pelo usuário na preparação do ambiente local. Como o Overleaf fazia muita coisa por conta própria por baixo dos panos, sem que o usuário tivesse a necessidade de pedir, aqui a coisa muda de figura. Por um lado é excelente que o usuário esteja totalmente no controle do ambiente, mas isso quer dizer que ele vai ter que saber exatamente o que está sendo executado e acontecendo dentro de seu próprio ambiente. Um ponto extra é a necessidade de se preocupar com seus arquivos, uma vez que não estão naturalmente armazenados com cópia na nuvem, mas somente de forma local, há uma camada extra de atenção para que eles não se percam para sempre por conta de eventuais falhas de hardware ou até mesmo deslizes do usuário.
+
+De forma geral, o ambiente mais conveniente para se utilizar o LaTeX localmente é o VSCodium ou uma de suas variantes. Além da instalação da extensão LaTeX Workshop, é preciso instalar o pŕoprio motor do LaTeX de forma separada, podendo o usuário optar pela instalação completa. Neste caso, o Tex Live serve para o pacote completo ao passo que o MikTex instala apenas as funcionalidades básicas e vai adicionando complementos conforme a necessidade do usuário, tal qual instalar uma extensão no navegador.
+
+\subsection{Aula 9}
+Essa aula é focada especificamente em controle de versões do código latex e manutenção de um repositório em um ambiente git para tal. No começo achei meio estranho eu precisar aplicar versionamento de código em um documento LaTeX, afinal é só um bloco de texto, mas ficou mais claro quando eu percebi que é extremamente útil. Por se tratar fundamentalmente de uma linguagem de programação específica, a adoção desse artifício é muito bem-vinda e necessária.
+
+O ambiente escolhido para armazenar o repositório do autor foi o GitHub, mas é possível escolher qualquer uma de suas variantes, conforme a preferência do freguês. Depois, o fluxo de trabalho é o mesmo para qualquer que seja o escolhido: instala o Git na máquina local; cria um repositório local; cria o arquivo .gitignore para impedir que o repositório seja povoado de arquivos temporários; configura o ambiente Git local com as informações de conta do GitHub; cria um repositório na nuvem e linka um com o outro e continuar o trabalho.
+
+tendo o ambiente previamente configurado, o fluxo de trabalho é mais ou menos o seguinte (pelo menos de acordo com o que o autor utiliza): git status, para conferir a situação atual do repositório; git add ., para preparar os arquivos modificados que ainda não estão no repositório na nuvem para sincronização; git commit -m 'aqui vai o que foi feito como últimas alterações e que justifiquem a mudança (ser suscinto)'; e por fim o git push para enviar as alterações ao repositório local e na nuvem.
+
+Esse tipo de fluxo facilita caso seja necessário voltar versões para uma em específico sem a necessidade de ficar salvando vários arquivos com nomes diferentes, mantendo o diretório de trabalho limpo e organizado.
+
+\subsection{Aula 10}
+\lipsum[1]

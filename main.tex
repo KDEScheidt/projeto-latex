@@ -1,0 +1,57 @@
+\documentclass[12pt, a4paper, twocolumn] {article} % Define a estrutura base do documento, tamanho da fonte, papel e disposição de colunas
+\usepackage[brazilian]{babel} % Traduz padrões e regras de hifenização
+\usepackage[utf8]{inputenc} % Habilita digitação de acentos no editor
+\usepackage[T1]{fontenc} % 
+\usepackage{lipsum} %Biblioteca de lero lero
+\usepackage[
+    top=3cm,
+    left=3cm,
+    bottom=2cm,
+    right=2cm
+]{geometry} % Seta as margens
+\usepackage{setspace}
+\usepackage{enumitem} %lista numerada
+\usepackage{graphicx} %habilita imagem
+\usepackage{booktabs} %tabelas de alto nível
+\usepackage{amsmath} %fornce ambientes matemáticos
+\usepackage{amsfonts} %fontes matemáticas
+\usepackage{amssymb} %símbolos especiais
+
+\graphicspath{{./img/}}
+
+
+%\onehalfspacing % Habilita espaçamento entre linhas
+\setlength{\parindent}{1.25cm} % Indentação a partir do segundo parágrafo
+
+\title{Isto é um projeto \LaTeX} % Define o título do documento
+
+\author % Elenca os autores do projeto
+    {KALEBE SCHEIDT\thanks{UDESC - kalebe.scheidt@edu.udesc.br}}
+    
+\date{\today} % Insere a data atual no documento
+
+\begin{document} % Abre o corpo do texto
+
+\maketitle % Printa o título na tela
+
+\begin{abstract} % Abre o campo resumo
+    \lipsum[1-2] % Enche o resumo de lixo
+\end{abstract} % Fecha o campo resumo
+
+
+\tableofcontents % Sumário, mas é só pra saber como faz mesmo
+
+\input{01_introducao.tex}
+
+\input{02_fundamentacao.tex}
+
+\input{03_metodologia.tex}
+
+\section{Considerações Finais}
+\lipsum[1]
+
+
+\bibliographystyle{plain}
+\bibliography{ref}
+
+\end{document} % Fecha o corpo do texto
