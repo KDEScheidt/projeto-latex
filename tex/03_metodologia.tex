@@ -37,7 +37,7 @@ Segundo Scheidt (2022), a tecnologia avança:
 \begin{quote} % Abre o ambiente de citação
     \singlespacing % Ativa espaçamento simples
     \small % Tamanho da fonte reduzido
-    "A transformação digital não é apenas uma mudança de ferramentas, mas uma remodelação completa na forma como as sociedades interagem, produzem e consomem."    
+    "A transformação digital não é apenas uma mudança de ferramentas, mas uma remodelação completa na forma como as sociedades interagem, produzem e consomem."
 \end{quote} % Fecha o ambiente de citação
 
 
@@ -54,6 +54,11 @@ Mais obras boas:
     \item Moby Dick, de Herman Meville
 \end{enumerate}
 
+Falando em Moby Dick, vou aproveitar pra fazer aqui um relato de uma das reflexões que mais faz sentido quando estive lendo a obra. Para quem não sabe, o livro foi escrito por um cara que \textbf{realmente} gostava muito de baleias. Então acaba que ele tem uma variação de escrita entre a narrativa e cetologia, que nada mais é que o estudo, entre outros animais, de baleias\cite{dicio2026}.
+
+O negócio é que ele intercala esses dois gêneros de escrita, então em um momento você está lendo sobre o capitão Ahab discursando o motivo de ele querer caçar a baleia branca e no outro vendo o protagonista tentando descobrir de acordo com seus próprios pensamentos e conhecimentos se o que a baleia espirra pra fora da água é só vapor ou se tem água líquida lá também.
+
+Efim, voltando ao que eu queria dizer, é por esse motivo que existe uma versão resumida do livro. Mas toda essa abordagem dele não é por acaso, inclusive, estudos já foram feitos sobre a real importância dos capítulos excessivamente cetológicos do livro\cite{moby}. Dito isso, recomendo a leitura.
 
 Lista de Estados brasileiros onde já estive:
 \begin{itemize} % Um dentro do outro
@@ -86,7 +91,7 @@ E deu super certo, veja só a imponência dessa equação posicionada perfeitame
     & l_{ij} \leq x_{ij} \leq u_{ij} \qquad \forall (i,j) \in A
 \end{align*}
 
-Essa aqui agora foi uma tentativa de representar a notação do problema de fluxo de custo mínimo, eu diria que obtivemos relativo sucesso.
+Essa aqui agora foi uma tentativa de representar a notação do problema de fluxo de custo mínimo, eu diria que obtivemos relativo sucesso. Inclusive, abordei este problema, que é um clássico da área de Pesquisa Operacional, no último ciclo de Iniciação Científica do Ceplan. Em linhas gerais, o problema busca responder à pergunta de como mover elementos de um ponto S a um ponto T de forma eficiente (por vezes de n pra n), respeitando as limitações da estrutura e de forma a minimizar ao máximo o custo desta operação\cite{boaventura}.
 
 Creio que com estas demonstrações foi possível ver na prática como o LaTeX lida com expressões/notações matemáticas e como o suporte que ele provê pra sua utilização facilita bastante a inclusão destes artifícios de modo que a formatação fique perfeita sem comprometer nem a estrutura geral do documento ou a sanidade mental do autor.
 
@@ -117,20 +122,21 @@ Um ponto de atenção sobre tabelas: o mundo acadêmico prefere tabelas apenas c
 \begin{table}[htbp]
     \centering
     \caption{Componentes e seus valores}
-    \begin{tabular}{lcr}
-    \toprule
-    Componente & Quantidade & Valor (R\$) \\
-    \midrule
-    Sensor Laser & 2 & 1500,00 \\
-    Microcontrolador & 5 & 45,00 \\
-    \bottomrule
-\end{tabular}
+    \begin{tabularx}{\linewidth}{X c r}
+        \toprule
+        Componente & Quantidade & Valor (R\$) \\
+        \midrule
+        Sensor Laser & 2 & 1500,00 \\
+        Microcontrolador & 5 & 45,00 \\
+        \bottomrule
+    \end{tabularx}
 \end{table}
+
 
 \subsection{Aula 6}
 A ideia foi aprender a fazer referências cruzadas e também referências bibliográficas. As referências cruzadas seriam aquelas citações que o autor faz de coisas que já estão dentro do corpo do texto, como uma imagem, tabela e por aí vai. Isso se faz com o uso dos labels específico de cada elemento no momento de sua inserção no texto. Caso ele tenha sido feito corretamente, a referência cruzada só chama essa informação do label para citação no texto.
 
-Já as referências bibliográficas são aquelas que comumente aparecem no fim do documento, citando todas as fontes consultadas para elaboração da pesquisa. Pra essa o LaTeX faz uso de um arquivo externo, de extensão .bib. Uma vez configurado esse arquivo, é só incluir o comando de citação no corpo do texto que ele já puxa a referência indicada do arquivo .bib. É uma maravilha e funciona de uma forma que colabora muito mais pra manter a sanidade mental do autor do que ao utilizar o Word.
+Já as referências bibliográficas são aquelas que comumente aparecem no fim do documento, citando todas as fontes consultadas para elaboração da pesquisa. Pra essa o LaTeX faz uso de um arquivo externo, de extensão .bib. Uma vez configurado esse arquivo, é só incluir o comando de citação no corpo do texto que ele já puxa a referência indicada do arquivo .bib. É uma maravilha e funciona de uma forma que colabora muito mais pra manter a sanidade mental do autor do que ao utilizar o Word. 
 
 \subsection{Aula 7}
 A aula de hoje foi sobre adaptação de templates acadêmicos. Até o momento utilizamos o template article, ele funciona bem pra rascunhos em geral, mas não compre com o que é necessário para trabalhos de publicação, por exemplo. É pra esse tipo de situação que abnTeX2 foi inventado. É um conjunto de ferramentas desenvolvidas por pesquisadores brasileiros que adapta o ambiente \LaTeX para redigir trabalhos no padrão ABNT. Dentro desse conjunto de ferramentas, temos suporte para comandos de folha de rosto, dedicatória, agradecimentos e até mesmo epígrafe, tudo formatado da maneira como deve ser. 
@@ -154,4 +160,8 @@ tendo o ambiente previamente configurado, o fluxo de trabalho é mais ou menos o
 Esse tipo de fluxo facilita caso seja necessário voltar versões para uma em específico sem a necessidade de ficar salvando vários arquivos com nomes diferentes, mantendo o diretório de trabalho limpo e organizado.
 
 \subsection{Aula 10}
-\lipsum[1]
+A refatoração do código para módulos foi um dos pontos altos do curso, fácil. Claro, todas as aulas agregaram bastante, mas essa foi aquele momento de parar de fazer qualquer coisa e bater palmas pra maravilha que é esse tempo em que vivemos.
+
+A ideia geral foi transformar as seções gerais do código em blocos separados em arquivos individuais. Isso quer dizer que introdução, fundamentação e metodologia, cada uma delas agora tem seu próprio arquivo. Isso quer dizer, entre muitas outras coisas, que fica muito mais fácil de achar um campo específico para editar, não é mais necessário rodar por um bloco de texto enorme até chegar no último tópico da metodologia para colocar aquela vírgula que faltava, por exemplo. Dessa forma o arquivo principal, main.tex, fica apenas com o esqueleto do artigo, contendo o preâmbulo e as devidas chamadas das seções.
+
+Existe uma possibilidade remota de uma parcela dos leitores não conseguirem conceber através deste tópico o benefício que modularizar o código em LaTeX traz, mas, confiem neste que vos fala, o resultado é dos deuses.

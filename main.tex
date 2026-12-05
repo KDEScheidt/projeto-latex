@@ -16,6 +16,15 @@
 \usepackage{amsmath} %fornce ambientes matemáticos
 \usepackage{amsfonts} %fontes matemáticas
 \usepackage{amssymb} %símbolos especiais
+\usepackage{tabularx}
+
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,      % cor dos links internos (sumário, figuras, tabelas)
+    citecolor=black,      % cor das citações bibliográficas
+    urlcolor=blue         % cor de links externos (URLs)
+}
 
 \graphicspath{{./img/}}
 
@@ -32,23 +41,33 @@
 
 \begin{document} % Abre o corpo do texto
 
-\maketitle % Printa o título na tela
+\twocolumn[
+  \begin{@twocolumnfalse}
+    \maketitle
+    \begin{abstract}
+        \noindent
+        Uma das maiores dificuldades ao redigir textos acadêmicos é a questão da formatação,ou seja, da maneira a escrever o documento, ao passo que se possa cumprir as normas exigidas, mas também facilitar todo o trabalho que isso envolve. Com esta questão em mente, o presente artigo pretende ser de certa forma um roteiro da jornada do autor pelas descobertas desta ferramenta maravilhosa chamada Latex. Os tópicos abrangem desde as motivações para utilização, funcionalidades básicas e o uso mais avançado buscando uma abordagem completa.
 
-\begin{abstract} % Abre o campo resumo
-    \lipsum[1-2] % Enche o resumo de lixo
-\end{abstract} % Fecha o campo resumo
+        \vspace{0.5em}
+        \noindent\textbf{Palavras-chave:} Latex, Formatação, Ferramenta, Normas.
+    \end{abstract}
+    \vspace{1.5em} % Espaço entre o resumo e o início das colunas
+  \end{@twocolumnfalse}
+]
 
 
 \tableofcontents % Sumário, mas é só pra saber como faz mesmo
 
-\input{01_introducao.tex}
+\input{tex/01_introducao.tex}
 
-\input{02_fundamentacao.tex}
+\input{tex/02_fundamentacao.tex}
 
-\input{03_metodologia.tex}
+\input{tex/03_metodologia.tex}
 
 \section{Considerações Finais}
-\lipsum[1]
+O resultado final do artigo cumpriu o objetivo de apresentar a ferramenta LaTeX como uma alternativa aos editores de texto que geralmente são utilizados. Foi possível perceber na prática todas as vantagens e benefícios da sua utilização. Entre elas, podemos citar a facilidade de criação e manutenção do sumário; a naturalidade com a qual ela lida com fórmulas/notação matemática; o suporte expressivo à atualização automática da numeração de figuras/tabelas e por último, mas não menos importante: o quão tranquilo é lidar com as referências bibliográficas utilizando a ferramenta.
+
+Por mais que a curva de aprendizado, por assim dizer, possa assustar em um primeiro momento, o resultado final mostra que o esforço vale a pena. Considerando todas as habilidades adquiridas no decorrer do processo, é possível concluir com total convicção de que a confecção de trabalhos acadêmicos oriundos deste que vos escreve nunca mais será a mesma.
 
 
 \bibliographystyle{plain}
